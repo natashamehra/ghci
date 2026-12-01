@@ -24,7 +24,7 @@ export default function WaysToInvolve({ data }: WaysToInvolveProps) {
   const secondaryWays = data.ways.filter(w => w.type === 'secondary');
 
   const [aipDeadline, setAipDeadline] = useState("Aug 31, 2026");
-  const [wequestDeadline, setWequestDeadline] = useState("Nov 30, 2026");
+  const [wequestDeadline, setWequestDeadline] = useState("Dec 7, 2026");
 
   useEffect(() => {
     const now = new Date();
