@@ -49,6 +49,7 @@ const TRACK_DOTS: Record<string, string> = {
   Plenary: 'dot-plenary',
   'Under 25': 'dot-under25',
   Expo: 'dot-expo',
+  Session: 'dot-expo', // Stutzee labels "Expo Hours - Live" as SESSION
 };
 
 /** Renders the mobile asset below lg and the desktop asset at lg+. Parent sets the size. */
