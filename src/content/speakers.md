@@ -4,9 +4,9 @@ subtitle: "Meet the leaders, innovators, and changemakers taking the stage at GH
 ctaText: "See more"
 ctaLink: "https://anitabindia.stutzee.com/ghci-27/speakers"
 speakers:
-  - name: "Aarti Singh"
-    role: "Sr. VP and Chief Digital Transformation Officer, Auto & Farm, Mahindra & Mahindra Ltd"
-    image: "/speakers/aarti-singh.webp"
+  - name: "Lalitha Indrakanti"
+    role: "CEO, Jaguar Land Rover Technology and Business Services India"
+    image: "/speakers/lalitha-indrakanti.webp"
   - name: "Gargi Dasgupta"
     role: "CTO, Mozark.ai"
     image: "/speakers/gargi-dasgupta.webp"
