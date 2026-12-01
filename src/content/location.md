@@ -43,12 +43,6 @@ accommodations:
       rateBasis: per room
       contact: +91 80 7100 8100
       note: ''
-    - name: The Zuri Whitefield Bengaluru
-      distance: ~4–5 km
-      rate: ₹7,000–11,000
-      rateBasis: per room
-      contact: —
-      note: ''
   - title: Business Hotels (4-star)
     properties:
     - name: Lemon Tree Hotel, Whitefield, Bengaluru
