@@ -22,6 +22,7 @@ import Contact from '@/components/eventivee/Contact';
 import FAQ from '@/components/eventivee/FAQ';
 import Footer from '@/components/eventivee/Footer';
 import Ticketing from '@/components/eventivee/Ticketing';
+import HackathonBanner from '@/components/eventivee/HackathonBanner';
 
 // Data loader
 import { getContentData } from '@/lib/content';
@@ -36,6 +37,7 @@ export default function EventiveePage() {
   const expectData = getContentData('what-to-expect');
   const speakersData = getContentData('speakers');
   const agendaData = getContentData('agenda');
+  const hackathonData = getContentData('hackathon');
   const architectsData = getContentData('architects');
   const involveData = getContentData('ways-to-involve');
   const partnerData = getContentData('partner-with-us');
@@ -66,6 +68,9 @@ export default function EventiveePage() {
         <div id="expect">{expectData && <WhatToExpect data={expectData as any} />}</div>
       </section>
       
+      {/* Hackathon promo (time-limited; hides itself after the registration deadline) */}
+      {hackathonData && <HackathonBanner data={hackathonData as any} />}
+
       {/* New Ticketing Section */}
       <Ticketing />
 
