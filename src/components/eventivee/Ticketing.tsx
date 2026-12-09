@@ -17,8 +17,7 @@ const defaultTickets = [
     features: [
       "Full access to GHCI 27 (sessions, workshops & networking)",
       "1-year AnitaB.org Global Membership",
-      "Attendee certification + digital badges (via Verix)",
-      "Virtual access available",
+      "Attendee certification + digital badges",
       "Free 6-month Brava membership (worth ₹45,000/year)"
     ],
     cardBlur: 0,
@@ -50,8 +49,7 @@ const defaultTickets = [
     features: [
       "Full access to GHCI 27 (sessions, workshops & networking)",
       "1-year AnitaB.org Global Membership",
-      "Attendee certification + digital badges (via Verix)",
-      "Virtual access available",
+      "Attendee certification + digital badges",
       "Free 6-month Brava membership (worth ₹45,000/year)"
     ],
     cardBlur: 70,
@@ -86,8 +84,7 @@ const defaultTickets = [
     features: [
       "Full access to GHCI 27 (sessions, workshops & networking)",
       "1-year AnitaB.org Global Membership",
-      "Attendee certification + digital badges (via Verix)",
-      "Virtual access available",
+      "Attendee certification + digital badges",
       "Free 6-month Brava membership (worth ₹45,000/year)"
     ],
     cardBlur: 70,
@@ -121,8 +118,7 @@ const defaultTickets = [
     features: [
       "Full access to GHCI 27 (sessions, workshops & networking)",
       "1-year AnitaB.org Global Membership",
-      "Attendee certification + digital badges (via Verix)",
-      "Virtual access available",
+      "Attendee certification + digital badges",
       "Free 6-month Brava membership (worth ₹45,000/year)"
     ],
     cardBlur: 70,
@@ -610,8 +606,7 @@ export default function Ticketing() {
       "features": [
         "Full access to GHCI 27 (sessions, workshops & networking)",
         "1-year AnitaB.org Global Membership",
-        "Attendee certification + digital badges (via Verix)",
-        "Virtual access available",
+        "Attendee certification + digital badges",
         "Free 6-month Brava membership (worth ₹45,000/year)"
       ],
       "cardBlur": 70,
@@ -641,8 +636,7 @@ export default function Ticketing() {
       "features": [
         "Access to Day 1 sessions, workshops & networking",
         "1-year AnitaB.org Global Membership",
-        "Attendee certification + digital badges (via Verix)",
-        "Virtual access available",
+        "Attendee certification + digital badges",
         "Free 6-month Brava membership (worth ₹45,000/year)"
       ],
       "cardBlur": 70,
@@ -672,8 +666,7 @@ export default function Ticketing() {
       "features": [
         "Full access to GHCI 27 (sessions, workshops & networking)",
         "1-year AnitaB.org Global Membership",
-        "Attendee certification + digital badges (via Verix)",
-        "Virtual access available",
+        "Attendee certification + digital badges",
         "Free 6-month Brava membership (worth ₹45,000/year)"
       ],
       "cardBlur": 0,
@@ -771,8 +764,7 @@ export default function Ticketing() {
       "features": [
         "Full access to GHCI 27 (sessions, workshops & networking)",
         "1-year AnitaB.org Global Membership",
-        "Attendee certification + digital badges (via Verix)",
-        "Virtual access available",
+        "Attendee certification + digital badges",
         "Free 6-month Brava membership (worth ₹45,000/year)"
       ],
       "cardBlur": 70,
@@ -897,8 +889,7 @@ export default function Ticketing() {
       "features": [
         "Full access to GHCI 27 (sessions, workshops & networking)",
         "1-year AnitaB.org Global Membership",
-        "Attendee certification + digital badges (via Verix)",
-        "Virtual access available",
+        "Attendee certification + digital badges",
         "Free 6-month Brava membership (worth ₹45,000/year)"
       ],
       "cardBlur": 70,
@@ -1022,8 +1013,7 @@ export default function Ticketing() {
       "features": [
         "Full access to GHCI 27 (sessions, workshops & networking)",
         "1-year AnitaB.org Global Membership",
-        "Attendee certification + digital badges (via Verix)",
-        "Virtual access available",
+        "Attendee certification + digital badges",
         "Free 6-month Brava membership (worth ₹45,000/year)"
       ],
       "cardBlur": 70,
@@ -1151,7 +1141,7 @@ export default function Ticketing() {
         "Full access to GHCI 27, including sessions, workshops, and networking",
         "Live Q&A, chats, polls, and curated networking opportunities",
         "1-year AnitaB.org Global Membership",
-        "Attendee certification + digital badges (via Verix)",
+        "Attendee certification + digital badges",
         "Free 6-month Brava membership (worth ₹45,000/year)"
       ],
       "cardBlur": 70,
@@ -1279,7 +1269,7 @@ export default function Ticketing() {
         "Full access to GHCI 27, including sessions, workshops, and networking",
         "Live Q&A, chats, polls, and curated networking opportunities",
         "1-year AnitaB.org Global Membership",
-        "Attendee certification + digital badges (via Verix)",
+        "Attendee certification + digital badges",
         "Free 6-month Brava membership (worth ₹45,000/year)"
       ],
       "cardBlur": 70,
