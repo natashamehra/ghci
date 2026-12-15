@@ -3,9 +3,9 @@ sectionTitle: "Experience GHCI"
 stats:
   - value: "12,000+"
     label: "attendees across experience levels"
-  - value: "350+"
+  - value: "300+"
     label: "speakers and industry leaders"
-  - value: "800+"
+  - value: "200+"
     label: "participating organizations"
 gallery:
   - "/experience/experience-center.png"
