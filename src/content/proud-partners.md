@@ -18,10 +18,8 @@ rows:
           - name: "Ford"
             logo: "/partners/ford.svg"
   - groups:
-      - label: "Bronze Partners"
+      - label: "Bronze Partner"
         partners:
-          - name: "Deloitte"
-            logo: "/partners/deloitte.svg"
           - name: "Telstra"
             logo: "/partners/telstra.png"
             size: "lg" # symbol-only mark, shown a little larger
