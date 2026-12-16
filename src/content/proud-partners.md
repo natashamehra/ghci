@@ -11,12 +11,10 @@ rows:
           - name: "IBM"
             logo: "/partners/ibm.png"
   - groups:
-      - label: "Silver Partners"
+      - label: "Silver Partner"
         partners:
           - name: "Avalara"
             logo: "/partners/avalara.svg"
-          - name: "Ford"
-            logo: "/partners/ford.svg"
   - groups:
       - label: "Bronze Partner"
         partners:
