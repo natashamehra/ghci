@@ -15,6 +15,7 @@ import WaysToInvolve from '@/components/eventivee/WaysToInvolve';
 import Perks from '@/components/eventivee/Perks';
 import PartnerWithUs from '@/components/eventivee/PartnerWithUs';
 import TrustedBy from '@/components/eventivee/TrustedBy';
+import ProudPartners from '@/components/eventivee/ProudPartners';
 import SponsorScholar from '@/components/eventivee/SponsorScholar';
 import Location from '@/components/eventivee/Location';
 import TicketPerks from '@/components/eventivee/TicketPerks';
@@ -41,6 +42,7 @@ export default function EventiveePage() {
   const architectsData = getContentData('architects');
   const involveData = getContentData('ways-to-involve');
   const partnerData = getContentData('partner-with-us');
+  const proudPartnersData = getContentData('proud-partners');
   const sponsorScholarData = getContentData('sponsor-scholar');
   const locationData = getContentData('location');
   const perksData = getContentData('perks');
@@ -76,12 +78,15 @@ export default function EventiveePage() {
 
       <div id="schedule">{agendaData && <Schedule data={agendaData as any} />}</div>
 
+      {/* GHCI 27 partners, then the Partner With Us pitch, right above Speakers */}
+      <div id="partners-27">{proudPartnersData && <ProudPartners data={proudPartnersData as any} />}</div>
+      <div id="partner">{partnerData && <PartnerWithUs data={partnerData as any} />}</div>
+      <div id="trusted">{partnerData && <TrustedBy data={partnerData as any} />}</div>
+
       <div id="speakers">{speakersData && <SpeakerGrid data={speakersData as any} />}</div>
       <div id="architects">{architectsData && <Architects data={architectsData as any} />}</div>
       <div id="involve">{involveData && <WaysToInvolve data={involveData as any} />}</div>
       
-      <div id="partner">{partnerData && <PartnerWithUs data={partnerData as any} />}</div>
-      <div id="trusted">{partnerData && <TrustedBy data={partnerData as any} />}</div>
       <div id="sponsor-scholar">{sponsorScholarData && <SponsorScholar data={sponsorScholarData as any} />}</div>
       <div id="location">{locationData && <Location data={locationData as any} />}</div>
       

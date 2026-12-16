@@ -5,8 +5,8 @@ heroTitle: "WeQuest"
 heroSubtitle: "Pitch. Connect. Grow."
 heroSubDescription: "Pitch before 12,000+ attendees at GHCI 27"
 heroDescription: "Connect with investors, mentors, and ecosystem leaders. Receive founder coaching, visibility, and recognition."
-heroCtaText: "Apply Now"
-heroCtaLink: "https://ghci27.stutzee.com/applications/wequest/create"
+heroCtaText: "Applications Closed"
+heroCtaLink: "#"
 heroImage: "/wequest-hero-bg.webp"
 
 whatIsTitle: "What is WeQuest?"
@@ -77,8 +77,8 @@ dates:
   - name: "Post-Event Recognition"
     date: "January 2027"
 
-ctaSectionTitle: "Applications Are Now Open"
-ctaSectionText: "Ready to take your startup to the next stage? Apply to WeQuest and pitch before investors, industry leaders, ecosystem partners, and one of the largest communities of women and allies in tech."
-ctaSectionButtonText: "APPLY NOW"
-ctaSectionButtonLink: "https://ghci27.stutzee.com/applications/wequest/create"
+ctaSectionTitle: "Applications Are Closed"
+ctaSectionText: "Applications for WeQuest are now closed."
+ctaSectionButtonText: "APPLICATIONS CLOSED"
+ctaSectionButtonLink: "#"
 ---
