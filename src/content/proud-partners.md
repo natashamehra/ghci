@@ -16,8 +16,10 @@ rows:
           - name: "Avalara"
             logo: "/partners/avalara.svg"
   - groups:
-      - label: "Bronze Partner"
+      - label: "Bronze Partners"
         partners:
+          - name: "Deloitte"
+            logo: "/partners/deloitte.svg" # Deloitte-approved file; keep the green dot and clear space around it
           - name: "Telstra"
             logo: "/partners/telstra.png"
             size: "lg" # symbol-only mark, shown a little larger
@@ -44,4 +46,26 @@ rows:
           - name: "Lloyds Technology Centre"
             logo: "/partners/lloyds.svg"
             size: "lg" # stacked horse + wordmark, needs a little more height
+      - label: "Radio Partner"
+        partners:
+          - name: "Red FM"
+            logo: "/partners/redfm.png"
+            size: "lg"
+# "Supported By" sits under the partner tiers, in one row of smaller cards.
+supportedBy:
+  title: "Supported By"
+  partners:
+    - name: "Government of Karnataka"
+      logo: "/partners/gok.jpg"
+      size: "lg"
+    - name: "Garage Labs"
+      logo: "/partners/garage-labs.jpg"
+      size: "lg"
+    - name: "India Global Expo News Platform Pvt. Ltd. (IGEN World)"
+      logo: "/partners/igen.jpg"
+    - name: "Viksit Bharat World"
+      logo: "/partners/vbw.jpg"
+      size: "lg"
+    - name: "On Purpose"
+      logo: "/partners/onpurpose.png"
 ---

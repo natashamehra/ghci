@@ -8,6 +8,7 @@ type ProudPartnersProps = {
   data: {
     title: string;
     rows: { groups: Group[] }[];
+    supportedBy?: { title: string; partners: Partner[] };
   };
 };
 
@@ -76,6 +77,34 @@ export default function ProudPartners({ data }: ProudPartnersProps) {
           </div>
         ))}
       </div>
+
+      {data.supportedBy && data.supportedBy.partners.length > 0 && (
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-40px' }}
+          transition={{ duration: 0.4 }}
+          className="relative mx-auto mt-16 max-w-6xl md:mt-24"
+        >
+          <h2 className="mb-8 text-center text-3xl font-normal tracking-tight md:mb-10 md:text-5xl">
+            {data.supportedBy.title}
+          </h2>
+          <ul className="flex flex-wrap justify-center gap-3 md:gap-5">
+            {data.supportedBy.partners.map((p) => (
+              <li key={p.name} className="w-[calc(50%-6px)] max-w-[200px] md:w-[200px]">
+                <div className="flex h-[92px] w-full items-center justify-center rounded-xl bg-white px-5 shadow-[0_10px_40px_-12px_rgba(163,36,130,0.45)] md:h-[110px] md:rounded-2xl md:px-6">
+                  <img
+                    src={p.logo}
+                    alt={p.name}
+                    loading="lazy"
+                    className={`${p.size === 'lg' ? 'max-h-[76%]' : 'max-h-[50%]'} max-w-full object-contain`}
+                  />
+                </div>
+              </li>
+            ))}
+          </ul>
+        </motion.div>
+      )}
     </section>
   );
 }
